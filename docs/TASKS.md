@@ -1,28 +1,52 @@
-# Vivenite - Master Task List
+FASE 1 - FOUNDATION ✅
 
-## FASE 1 - FOUNDATION
+FASE 2 - APP USUARIO
+- Home
+- Mapa
+- Búsqueda
+- Landing Standard
+- Landing Premium
+- Eventos
+- Beneficios
+- Celebraciones
+- Perfil
+- Reputación
+- Autenticación
 
-- [ ] Estructura repositorio
-- [ ] Documentación base
-- [ ] Arquitectura técnica
-- [ ] Configuración Codex
-- [ ] Configuración GitHub
-- [ ] Definición stack tecnológico
+FASE 3 - DUEÑO
+- Dashboard
+- Eventos
+- Beneficios
+- Celebraciones
+- Equipo
+- Configuración Venue
 
-## FASE 2 - DATA MODEL
+FASE 4 - OPERACIÓN
+- Acceso
+- Beneficios
+- Barra
+- Supervisor
+- Validaciones
+- Incidentes
 
-- [ ] Modelo usuarios
-- [ ] Modelo establecimientos
-- [ ] Modelo eventos
-- [ ] Modelo beneficios
-- [ ] Modelo celebraciones
-- [ ] Modelo reputación
+FASE 5 - EMBAJADORES
+- Gestión Embajadores
+- Invitaciones
+- Tracking
+- Rankings
 
-## FASE 3 - BACKEND
+FASE 6 - BACKOFFICE VIVENITE
+- Moderación
+- Soporte
+- Analytics
+- Operación Global
 
-- [ ] API Base
-- [ ] Autenticación
-- [ ] Roles y permisos
-- [ ] CRUD Establecimientos
-- [ ] CRUD Eventos
-- [ ] CRUD Beneficios
+FASE 7 - BACKEND
+- APIs
+- Auth
+- Roles
+- Integraciones
+
+FASE 8 - DATA MODEL
+
+FASE 9 - INFRA AWS
